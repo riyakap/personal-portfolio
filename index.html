@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Riya Kapadekar — Portfolio</title>
+    <meta name="description" content="Portfolio of Riya Kapadekar — Informatics @ UC Irvine (Donald Bren School of ICS).">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Fallback web fonts (used only if your local Maglony/Viory files aren't present) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="data:," />
+</head>
+
+<body>
+    <!-- Header / Nav -->
+    <header class="site-header" id="top">
+        <a class="logo" href="#top">Riya</a>
+
+        <nav class="nav" aria-label="Primary">
+            <button class="nav__toggle" aria-expanded="false" aria-label="Toggle menu">
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+      </button>
+            <ul class="nav__list">
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#experience" class="nav__link">Experience</a></li>
+                <li><a href="#involvement" class="nav__link">Involvements</a></li>
+                <li><a href="#projects" class="nav__link">Projects</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero / About -->
+    <section id="about" class="section section--hero">
+        <div class="hero__grid">
+            <div class="hero__text">
+                <h1 class="hero__title">Riya Kapadekar</h1>
+                <p class="hero__subtitle">
+                    UC Irvine — Donald Bren School of Information & Computer Sciences<br/>
+                    <strong>Major:</strong> Informatics • <strong>Minor:</strong> Psychology • <strong>Graduation:</strong> 2027
+                </p>
+
+                <div class="hero__tags">
+                    <span>Product Management</span>
+                    <span>Project Management</span>
+                    <span>UI/UX</span>
+                </div>
+
+                <div class="hero__hobbies">
+                    <h3>Hobbies</h3>
+                    <ul>
+                        <li>Going to the gym</li>
+                        <li>Healthy cooking</li>
+                        <li>Creating niche playlists & Pinterest boards</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="hero__image">
+                <!-- Replace with your image: put file in assets/images/headshot.jpg -->
+                <img src="assets/images/headshot2025.jpg" alt="Photo of Riya Kapadekar" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+        <div class="section__header">
+            <h2>Experience</h2>
+            <p>Hands-on roles in product strategy, research, and operations.</p>
+        </div>
+
+        <div class="card-grid">
+            <!-- News Corp -->
+            <article class="card reveal">
+                <div class="card__logo">
+                    <!-- Replace with your logo file in assets/images/news-corp-logo.png -->
+                    <img src="assets/images/news_corp.jpg" alt="News Corp logo" />
+                </div>
+                <div class="card__body">
+                    <h3>Digital Product AI Strategy Extern</h3>
+                    <p>News Corp</p>
+                    <ul class="card__bullets">
+                        <li>Explored AI-driven personalization for Gen Z audiences.</li>
+                        <li>Blended qualitative + quantitative insights to inform product strategy.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- UCI Paul Merage -->
+            <article class="card reveal">
+                <div class="card__logo">
+                    <!-- Replace with your logo file in assets/images/uci-logo.png -->
+                    <img src="assets/images/uci.jpg" alt="UCI logo" />
+                </div>
+                <div class="card__body">
+                    <h3>Specialty Masters Program Student Assistant</h3>
+                    <p>UCI Paul Merage School of Business</p>
+                    <ul class="card__bullets">
+                        <li>Supported data accuracy and operational workflows.</li>
+                        <li>Collaborated across teams to streamline student-facing processes.</li>
+                    </ul>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Involvements -->
+    <section id="involvement" class="section">
+        <div class="section__header">
+            <h2>School Involvements</h2>
+            <p>Delta Sigma Pi — UCI’s top professional business fraternity.</p>
+        </div>
+
+        <div class="involvement">
+            <div class="involvement__logo">
+                <!-- Replace with your DSP logo file in assets/images/dsp-logo.png -->
+                <img src="assets/images/dsp.jpg" alt="Delta Sigma Pi logo" />
+            </div>
+            <div class="involvement__roles">
+                <div class="role reveal">
+                    <h3>Vice President of Professional Activities</h3>
+                    <p>June 2025 – Present</p>
+                </div>
+                <div class="role reveal">
+                    <h3>Director of External Relations</h3>
+                    <p>Jan 2025 – June 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <div class="section__header">
+            <h2>Projects</h2>
+            <p>Rounded cards that enlarge on hover with gentle shadows.</p>
+        </div>
+
+        <div class="card-grid">
+            <!-- Meal Generator -->
+            <article class="card card--project reveal">
+                <div class="card__thumb">
+                    <!-- Replace with a screenshot in assets/images/meal-generator.png -->
+                    <img src="assets/images/meal_generator.png" alt="Meal Generator website screenshot" />
+                </div>
+                <div class="card__body">
+                    <h3>Meal Generator</h3>
+                    <p>Designed & coded a website that outputs recipes based on user-inputted ingredients.</p>
+                    <p class="card__tools">Tools: HTML, CSS, JS, Vercel</p>
+                    <div class="card__actions">
+                        <!-- Optional: add live/demo links -->
+                        <!-- <a class="btn" href="https://riya-mealcreator.vercel.app/" target="_blank" rel="noopener">Live</a> -->
+                        <!-- <a class="btn btn--ghost" href="https://github.com/riyakap/YOUR_REPO" target="_blank" rel="noopener">Code</a> -->
+                    </div>
+                </div>
+            </article>
+
+            <!-- Student Planner UI -->
+            <article class="card card--project reveal">
+                <div class="card__thumb">
+                    <!-- Replace with a screenshot in assets/images/student-planner.png -->
+                    <img src="assets/images/figma.png" alt="Student Planner UI screenshot" />
+                </div>
+                <div class="card__body">
+                    <h3>Student Planner UI</h3>
+                    <p>Visually engaging planner with customizable scheduling, color-coded priorities, and intuitive navigation.</p>
+                    <p class="card__tools">Tools: Figma</p>
+                    <div class="card__actions">
+                        <!-- <a class="btn" href="https://www.figma.com/proto/uKefoAOQTwAcfHWOexE0jA/student-planner?node-id=5-97&t=lAHO52ClNn3152Rm-1" target="_blank" rel="noopener">Figma</a> -->
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="section__header">
+            <h2>Contact</h2>
+            <p>Let’s connect.</p>
+        </div>
+
+        <div class="contact__grid">
+            <a class="contact__card" href="mailto:kapadekar.riya@gmail.com">
+                <span class="contact__label">Email</span>
+                <span class="contact__value">kapadekar.riya@gmail.com</span>
+            </a>
+
+            <a class="contact__card" href="http://www.linkedin.com/in/riya-kapadekar" target="_blank" rel="noopener">
+                <span class="contact__label">LinkedIn</span>
+                <span class="contact__value">linkedin.com/in/riya-kapadekar</span>
+            </a>
+
+            <a class="contact__card" href="https://github.com/riyakap" target="_blank" rel="noopener">
+                <span class="contact__label">GitHub</span>
+                <span class="contact__value">github.com/riyakap</span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Riya Kapadekar</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
